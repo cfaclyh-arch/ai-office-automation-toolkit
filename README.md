@@ -26,7 +26,7 @@ The project aims to make everyday administrative work easier through accessible 
 Clone the repository:
 
 ```bash
-git clone https://github.com/cfac-lyh/ai-office-automation-toolkit.git
+git clone https://github.com/cfaclyh-arch/ai-office-automation-toolkit.git
 cd ai-office-automation-toolkit
 ```
 
